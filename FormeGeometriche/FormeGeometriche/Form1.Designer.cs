@@ -28,12 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            lblfiguregeometriche = new Label();
+            SuspendLayout();
+            // 
+            // lblfiguregeometriche
+            // 
+            lblfiguregeometriche.AutoSize = true;
+            lblfiguregeometriche.Font = new Font("Segoe UI", 22F);
+            lblfiguregeometriche.Location = new Point(261, 26);
+            lblfiguregeometriche.Name = "lblfiguregeometriche";
+            lblfiguregeometriche.Size = new Size(280, 41);
+            lblfiguregeometriche.TabIndex = 0;
+            lblfiguregeometriche.Text = "Figure Geometriche";
+            lblfiguregeometriche.Click += lblfiguregeometriche_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 450);
+            Controls.Add(lblfiguregeometriche);
+            Name = "Form1";
+            Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Label lblfiguregeometriche;
     }
 }
