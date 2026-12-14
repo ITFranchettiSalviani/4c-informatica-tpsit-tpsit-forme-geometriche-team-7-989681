@@ -6,5 +6,6 @@ namespace FormeGeometriche
         {
             InitializeComponent();
         }
+
     }
 }
