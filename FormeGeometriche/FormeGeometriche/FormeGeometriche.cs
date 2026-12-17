@@ -6,17 +6,36 @@ using System.Threading.Tasks;
 
 namespace FormeGeometriche
 {
-    internal class FormeGeometriche
+    internal abstract class FormeGeometriche
     {
-        private int lato;
-        private int perimetro;
-        private int area;
+        protected int lato;
+        protected int perimetro;
+        protected int area;
 
         public FormeGeometriche(int lato)
         {
             this.lato = lato;
             this.perimetro = 0;
             this.area = 0;
+        }
+
+        public abstract int calcolaPerimetro();
+
+        public abstract int calcolaArea();
+
+        public int getLato()
+        {
+            return this.lato;
+        }
+
+        public int getPerimetro()
+        {
+            return this.perimetro;
+        }
+
+        public int getArea()
+        {
+            return this.area;
         }
     }
 }
