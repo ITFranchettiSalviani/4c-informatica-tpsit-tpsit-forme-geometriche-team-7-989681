@@ -33,6 +33,10 @@
             cmbScegliFigura2 = new ComboBox();
             lblTestoScelta2 = new Label();
             lblperimetroprimafigura = new Label();
+            cmbscegliformageometrica = new ComboBox();
+            lblperimetrosecondafigura = new Label();
+            txtrisultatoperimetro1 = new TextBox();
+            txtrisultatoperimetro2 = new TextBox();
             SuspendLayout();
             // 
             // lblfiguregeometriche
@@ -44,7 +48,6 @@
             lblfiguregeometriche.Size = new Size(280, 41);
             lblfiguregeometriche.TabIndex = 0;
             lblfiguregeometriche.Text = "Figure Geometriche";
-            // 
             // 
             // lblTestoScelta
             // 
@@ -59,7 +62,7 @@
             // 
             cmbScegliFigura2.FormattingEnabled = true;
             cmbScegliFigura2.Items.AddRange(new object[] { "Triangolo", "Quadrato", "Cerchio", "Rettangolo" });
-            cmbScegliFigura2.Location = new Point(468, 168);
+            cmbScegliFigura2.Location = new Point(405, 168);
             cmbScegliFigura2.Name = "cmbScegliFigura2";
             cmbScegliFigura2.Size = new Size(145, 23);
             cmbScegliFigura2.TabIndex = 3;
@@ -82,11 +85,49 @@
             lblperimetroprimafigura.TabIndex = 5;
             lblperimetroprimafigura.Text = "Perimetro della prima figura:";
             // 
+            // cmbscegliformageometrica
+            // 
+            cmbscegliformageometrica.FormattingEnabled = true;
+            cmbscegliformageometrica.Items.AddRange(new object[] { "Rettangolo", "Quadrato", "Cerchio", "Triangolo" });
+            cmbscegliformageometrica.Location = new Point(32, 168);
+            cmbscegliformageometrica.Name = "cmbscegliformageometrica";
+            cmbscegliformageometrica.Size = new Size(172, 23);
+            cmbscegliformageometrica.TabIndex = 6;
+            // 
+            // lblperimetrosecondafigura
+            // 
+            lblperimetrosecondafigura.AutoSize = true;
+            lblperimetrosecondafigura.Location = new Point(405, 219);
+            lblperimetrosecondafigura.Name = "lblperimetrosecondafigura";
+            lblperimetrosecondafigura.Size = new Size(168, 15);
+            lblperimetrosecondafigura.TabIndex = 7;
+            lblperimetrosecondafigura.Text = "Perimetro della seconda figura";
+            // 
+            // txtrisultatoperimetro1
+            // 
+            txtrisultatoperimetro1.Location = new Point(32, 237);
+            txtrisultatoperimetro1.Name = "txtrisultatoperimetro1";
+            txtrisultatoperimetro1.ReadOnly = true;
+            txtrisultatoperimetro1.Size = new Size(158, 23);
+            txtrisultatoperimetro1.TabIndex = 8;
+            // 
+            // txtrisultatoperimetro2
+            // 
+            txtrisultatoperimetro2.Location = new Point(405, 237);
+            txtrisultatoperimetro2.Name = "txtrisultatoperimetro2";
+            txtrisultatoperimetro2.ReadOnly = true;
+            txtrisultatoperimetro2.Size = new Size(168, 23);
+            txtrisultatoperimetro2.TabIndex = 9;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1334, 622);
+            Controls.Add(txtrisultatoperimetro2);
+            Controls.Add(txtrisultatoperimetro1);
+            Controls.Add(lblperimetrosecondafigura);
+            Controls.Add(cmbscegliformageometrica);
             Controls.Add(lblperimetroprimafigura);
             Controls.Add(lblTestoScelta2);
             Controls.Add(cmbScegliFigura2);
@@ -106,5 +147,9 @@
         private ComboBox cmbScegliFigura2;
         private Label lblTestoScelta2;
         private Label lblperimetroprimafigura;
+        private ComboBox cmbscegliformageometrica;
+        private Label lblperimetrosecondafigura;
+        private TextBox txtrisultatoperimetro1;
+        private TextBox txtrisultatoperimetro2;
     }
 }
