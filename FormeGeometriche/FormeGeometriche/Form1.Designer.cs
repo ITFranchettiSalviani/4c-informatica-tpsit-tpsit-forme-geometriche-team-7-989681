@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             lblfiguregeometriche = new Label();
-            this.cmbScegliFigura = new ComboBox();
             lblTestoScelta = new Label();
             cmbScegliFigura2 = new ComboBox();
             lblTestoScelta2 = new Label();
@@ -46,14 +45,6 @@
             lblfiguregeometriche.TabIndex = 0;
             lblfiguregeometriche.Text = "Figure Geometriche";
             // 
-            // cmbScegliFigura
-            // 
-            this.cmbScegliFigura.FormattingEnabled = true;
-            this.cmbScegliFigura.Items.AddRange(new object[] { "Triangolo", "Quadrato", "Cerchio", "Rettangolo" });
-            this.cmbScegliFigura.Location = new Point(91, 168);
-            this.cmbScegliFigura.Name = "cmbScegliFigura";
-            this.cmbScegliFigura.Size = new Size(145, 23);
-            this.cmbScegliFigura.TabIndex = 1;
             // 
             // lblTestoScelta
             // 
@@ -100,7 +91,6 @@
             Controls.Add(lblTestoScelta2);
             Controls.Add(cmbScegliFigura2);
             Controls.Add(lblTestoScelta);
-            Controls.Add(this.cmbScegliFigura);
             Controls.Add(lblfiguregeometriche);
             Name = "Form1";
             Text = "Form1";
