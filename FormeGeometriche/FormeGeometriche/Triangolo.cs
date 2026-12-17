@@ -8,23 +8,20 @@ namespace FormeGeometriche
 {
     internal class Triangolo : FormeGeometriche
     {
-        public Triangolo(int lato) : base()
+        public Triangolo(int lato) : base(lato)
         {
-            this.lato = lato;
-            this.area = CalcolaArea();
-            this.perimetro = CalcolaPerimetro();
         }
 
-        public override int CalcolaArea()
+        public override int calcolaArea()
         {
-            return (int)((lato * lato * Math.Sqrt(3)) / 4);
+            double altezza = Math.Sqrt(Math.Pow(this.lato, 2) - Math.Pow(this.lato / 2, 2));
+            double area = (this.lato * altezza) / 2;
+            return (int) (area);
         }
 
-        // Calcolo perimetro triangolo equilatero
-        public override int CalcolaPerimetro()
+        public override int calcolaPerimetro()
         {
-            return lato * 3;
+            return this.lato * 3;
         }
-
     }
 }
