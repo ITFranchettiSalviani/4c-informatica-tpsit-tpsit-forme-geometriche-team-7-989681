@@ -40,7 +40,7 @@
             lblfiguregeometriche.Size = new Size(280, 41);
             lblfiguregeometriche.TabIndex = 0;
             lblfiguregeometriche.Text = "Figure Geometriche";
-            lblfiguregeometriche.Click += lblfiguregeometriche_Click;
+
             // 
             // Form1
             // 
