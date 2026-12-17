@@ -1,0 +1,2 @@
+DESCRIZIONE: La classe creata , definita FormeGeometriche, fa da classe padre per tutte le altre figure che a tempo verranno inserite. Nella classe ho inserito gli attributi (lato, perimetro, area), i metodi astratti (calcolaPerimetro(), calcolaArea()) e i metodi getter degli attributi (getLato(), getPerimetro(), getArea()).
+Nessun problema riscontrato con la creazione della classe.
