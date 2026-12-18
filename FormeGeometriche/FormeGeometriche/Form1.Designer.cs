@@ -43,13 +43,18 @@
             lblareasecondafigura = new Label();
             btncalcolaprimafigura = new Button();
             btncalcolasecondafigura = new Button();
+            lbllatofig = new Label();
+            lbllunghezzalato2 = new Label();
+            txtlunghezzalatoprimo = new TextBox();
+            txtlunghezzalatosecondo = new TextBox();
             SuspendLayout();
             // 
             // lblfiguregeometriche
             // 
             lblfiguregeometriche.AutoSize = true;
             lblfiguregeometriche.Font = new Font("Showcard Gothic", 21.75F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
-            lblfiguregeometriche.Location = new Point(505, 69);
+            lblfiguregeometriche.ForeColor = Color.BlanchedAlmond;
+            lblfiguregeometriche.Location = new Point(329, 108);
             lblfiguregeometriche.Name = "lblfiguregeometriche";
             lblfiguregeometriche.Size = new Size(348, 36);
             lblfiguregeometriche.TabIndex = 0;
@@ -58,61 +63,68 @@
             // lblTestoScelta
             // 
             lblTestoScelta.AutoSize = true;
-            lblTestoScelta.Location = new Point(162, 139);
+            lblTestoScelta.Font = new Font("Unispace", 9F, FontStyle.Bold);
+            lblTestoScelta.ForeColor = Color.GreenYellow;
+            lblTestoScelta.Location = new Point(75, 168);
             lblTestoScelta.Name = "lblTestoScelta";
-            lblTestoScelta.Size = new Size(288, 15);
+            lblTestoScelta.Size = new Size(385, 14);
             lblTestoScelta.TabIndex = 2;
             lblTestoScelta.Text = "Inserisci la prima forma geometria che vuoi calcolare:";
             // 
             // cmbScegliFigura2
             // 
             cmbScegliFigura2.FormattingEnabled = true;
-            cmbScegliFigura2.Items.AddRange(new object[] { "Triangolo", "Quadrato", "Cerchio", "Rettangolo" });
-            cmbScegliFigura2.Location = new Point(961, 168);
+            cmbScegliFigura2.Items.AddRange(new object[] { "Pentagono", "Quadrato", "Ettagono", "Triangolo", "Esagono" });
+            cmbScegliFigura2.Location = new Point(645, 185);
             cmbScegliFigura2.Name = "cmbScegliFigura2";
-            cmbScegliFigura2.Size = new Size(229, 23);
+            cmbScegliFigura2.Size = new Size(260, 23);
             cmbScegliFigura2.TabIndex = 3;
             // 
             // lblTestoScelta2
             // 
             lblTestoScelta2.AutoSize = true;
-            lblTestoScelta2.Font = new Font("Unispace", 9.749999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTestoScelta2.Location = new Point(867, 150);
+            lblTestoScelta2.Font = new Font("Unispace", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTestoScelta2.ForeColor = Color.GreenYellow;
+            lblTestoScelta2.Location = new Point(566, 168);
             lblTestoScelta2.Name = "lblTestoScelta2";
-            lblTestoScelta2.Size = new Size(455, 15);
+            lblTestoScelta2.Size = new Size(399, 14);
             lblTestoScelta2.TabIndex = 4;
             lblTestoScelta2.Text = "Inserisci la seconda forma geometria che vuoi calcolare:";
             // 
             // lblperimetroprimafigura
             // 
             lblperimetroprimafigura.AutoSize = true;
-            lblperimetroprimafigura.Location = new Point(162, 218);
+            lblperimetroprimafigura.Font = new Font("Eras Medium ITC", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblperimetroprimafigura.ForeColor = Color.Aquamarine;
+            lblperimetroprimafigura.Location = new Point(125, 294);
             lblperimetroprimafigura.Name = "lblperimetroprimafigura";
-            lblperimetroprimafigura.Size = new Size(158, 15);
+            lblperimetroprimafigura.Size = new Size(173, 15);
             lblperimetroprimafigura.TabIndex = 5;
             lblperimetroprimafigura.Text = "Perimetro della prima figura:";
             // 
             // cmbscegliformageometrica
             // 
             cmbscegliformageometrica.FormattingEnabled = true;
-            cmbscegliformageometrica.Items.AddRange(new object[] { "Rettangolo", "Quadrato", "Cerchio", "Triangolo" });
-            cmbscegliformageometrica.Location = new Point(162, 168);
+            cmbscegliformageometrica.Items.AddRange(new object[] { "Pentagono", "Quadrato", "Ettagono", "Triangolo", "Esagono" });
+            cmbscegliformageometrica.Location = new Point(104, 185);
             cmbscegliformageometrica.Name = "cmbscegliformageometrica";
-            cmbscegliformageometrica.Size = new Size(172, 23);
+            cmbscegliformageometrica.Size = new Size(237, 23);
             cmbscegliformageometrica.TabIndex = 6;
             // 
             // lblperimetrosecondafigura
             // 
             lblperimetrosecondafigura.AutoSize = true;
-            lblperimetrosecondafigura.Location = new Point(1022, 218);
+            lblperimetrosecondafigura.Font = new Font("Eras Medium ITC", 9.75F);
+            lblperimetrosecondafigura.ForeColor = Color.Aquamarine;
+            lblperimetrosecondafigura.Location = new Point(698, 294);
             lblperimetrosecondafigura.Name = "lblperimetrosecondafigura";
-            lblperimetrosecondafigura.Size = new Size(168, 15);
+            lblperimetrosecondafigura.Size = new Size(185, 15);
             lblperimetrosecondafigura.TabIndex = 7;
             lblperimetrosecondafigura.Text = "Perimetro della seconda figura";
             // 
             // txtrisultatoperimetro1
             // 
-            txtrisultatoperimetro1.Location = new Point(162, 236);
+            txtrisultatoperimetro1.Location = new Point(130, 315);
             txtrisultatoperimetro1.Name = "txtrisultatoperimetro1";
             txtrisultatoperimetro1.ReadOnly = true;
             txtrisultatoperimetro1.Size = new Size(158, 23);
@@ -120,7 +132,7 @@
             // 
             // txtrisultatoperimetro2
             // 
-            txtrisultatoperimetro2.Location = new Point(1022, 236);
+            txtrisultatoperimetro2.Location = new Point(715, 315);
             txtrisultatoperimetro2.Name = "txtrisultatoperimetro2";
             txtrisultatoperimetro2.ReadOnly = true;
             txtrisultatoperimetro2.Size = new Size(168, 23);
@@ -128,7 +140,7 @@
             // 
             // txtareaprimafigura
             // 
-            txtareaprimafigura.Location = new Point(162, 318);
+            txtareaprimafigura.Location = new Point(130, 397);
             txtareaprimafigura.Name = "txtareaprimafigura";
             txtareaprimafigura.ReadOnly = true;
             txtareaprimafigura.Size = new Size(158, 23);
@@ -136,7 +148,7 @@
             // 
             // txtareasecondafigura
             // 
-            txtareasecondafigura.Location = new Point(1022, 318);
+            txtareasecondafigura.Location = new Point(715, 397);
             txtareasecondafigura.Name = "txtareasecondafigura";
             txtareasecondafigura.ReadOnly = true;
             txtareasecondafigura.Size = new Size(168, 23);
@@ -145,44 +157,91 @@
             // lblareafigura
             // 
             lblareafigura.AutoSize = true;
-            lblareafigura.Location = new Point(162, 300);
+            lblareafigura.Font = new Font("Eras Medium ITC", 9.75F);
+            lblareafigura.ForeColor = Color.Aquamarine;
+            lblareafigura.Location = new Point(130, 379);
             lblareafigura.Name = "lblareafigura";
-            lblareafigura.Size = new Size(127, 15);
+            lblareafigura.Size = new Size(141, 15);
             lblareafigura.TabIndex = 12;
             lblareafigura.Text = "Area della prima figura";
             // 
             // lblareasecondafigura
             // 
             lblareasecondafigura.AutoSize = true;
-            lblareasecondafigura.Location = new Point(1050, 300);
+            lblareasecondafigura.Font = new Font("Eras Medium ITC", 9.75F);
+            lblareasecondafigura.ForeColor = Color.Aquamarine;
+            lblareasecondafigura.Location = new Point(727, 379);
             lblareasecondafigura.Name = "lblareasecondafigura";
-            lblareasecondafigura.Size = new Size(140, 15);
+            lblareasecondafigura.Size = new Size(156, 15);
             lblareasecondafigura.TabIndex = 13;
             lblareasecondafigura.Text = "Area della seconda figura";
             // 
             // btncalcolaprimafigura
             // 
-            btncalcolaprimafigura.Location = new Point(358, 218);
+            btncalcolaprimafigura.Font = new Font("Stencil", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btncalcolaprimafigura.ForeColor = SystemColors.ControlText;
+            btncalcolaprimafigura.Location = new Point(304, 231);
             btncalcolaprimafigura.Name = "btncalcolaprimafigura";
-            btncalcolaprimafigura.Size = new Size(75, 74);
+            btncalcolaprimafigura.Size = new Size(84, 46);
             btncalcolaprimafigura.TabIndex = 14;
             btncalcolaprimafigura.Text = "Calcola ";
             btncalcolaprimafigura.UseVisualStyleBackColor = true;
             // 
             // btncalcolasecondafigura
             // 
-            btncalcolasecondafigura.Location = new Point(914, 218);
+            btncalcolasecondafigura.Font = new Font("Stencil", 12F);
+            btncalcolasecondafigura.ForeColor = SystemColors.ControlText;
+            btncalcolasecondafigura.Location = new Point(607, 231);
             btncalcolasecondafigura.Name = "btncalcolasecondafigura";
-            btncalcolasecondafigura.Size = new Size(75, 74);
+            btncalcolasecondafigura.Size = new Size(92, 46);
             btncalcolasecondafigura.TabIndex = 15;
             btncalcolasecondafigura.Text = "Calcola";
             btncalcolasecondafigura.UseVisualStyleBackColor = true;
+            // 
+            // lbllatofig
+            // 
+            lbllatofig.AutoSize = true;
+            lbllatofig.Font = new Font("Eras Medium ITC", 9.75F);
+            lbllatofig.Location = new Point(120, 223);
+            lbllatofig.Name = "lbllatofig";
+            lbllatofig.Size = new Size(178, 15);
+            lbllatofig.TabIndex = 16;
+            lbllatofig.Text = "Inserisci la lunghezza del lato:";
+            // 
+            // lbllunghezzalato2
+            // 
+            lbllunghezzalato2.AutoSize = true;
+            lbllunghezzalato2.Font = new Font("Eras Medium ITC", 9.75F);
+            lbllunghezzalato2.Location = new Point(705, 223);
+            lbllunghezzalato2.Name = "lbllunghezzalato2";
+            lbllunghezzalato2.Size = new Size(178, 15);
+            lbllunghezzalato2.TabIndex = 17;
+            lbllunghezzalato2.Text = "Inserisci la lunghezza del lato:";
+            // 
+            // txtlunghezzalatoprimo
+            // 
+            txtlunghezzalatoprimo.Location = new Point(150, 245);
+            txtlunghezzalatoprimo.Name = "txtlunghezzalatoprimo";
+            txtlunghezzalatoprimo.Size = new Size(100, 23);
+            txtlunghezzalatoprimo.TabIndex = 18;
+            // 
+            // txtlunghezzalatosecondo
+            // 
+            txtlunghezzalatosecondo.Location = new Point(739, 245);
+            txtlunghezzalatosecondo.Name = "txtlunghezzalatosecondo";
+            txtlunghezzalatosecondo.Size = new Size(100, 23);
+            txtlunghezzalatosecondo.TabIndex = 19;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1334, 641);
+            BackColor = Color.DarkSlateGray;
+            ClientSize = new Size(1029, 516);
+            Controls.Add(txtlunghezzalatosecondo);
+            Controls.Add(txtlunghezzalatoprimo);
+            Controls.Add(lbllunghezzalato2);
+            Controls.Add(lbllatofig);
             Controls.Add(btncalcolasecondafigura);
             Controls.Add(btncalcolaprimafigura);
             Controls.Add(lblareasecondafigura);
@@ -198,6 +257,7 @@
             Controls.Add(cmbScegliFigura2);
             Controls.Add(lblTestoScelta);
             Controls.Add(lblfiguregeometriche);
+            ForeColor = SystemColors.ControlLightLight;
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -222,5 +282,9 @@
         private Label lblareasecondafigura;
         private Button btncalcolaprimafigura;
         private Button btncalcolasecondafigura;
+        private Label lbllatofig;
+        private Label lbllunghezzalato2;
+        private TextBox txtlunghezzalatoprimo;
+        private TextBox txtlunghezzalatosecondo;
     }
 }
