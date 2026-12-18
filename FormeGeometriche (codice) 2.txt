@@ -1,0 +1,7 @@
+DESCRIZIONE: Creazione delle classi (Triangolo, Quadrato, Pentagono, Esagono, Ettagono) e implementazione dell'ereditarietà da parte della classe FormeGeometriche.
+
+Problema 1) Quando ho fatto ereditare una sottoclasse il programma mi dava errori e non ricosceva i metodi implementati della classe FormeGeometriche.
+
+Problema 2) Quando ho costruito il costruttore di una delle sottoclassi c'è stato un disguido, il costruttore implementato veniva considerato errore e non spaevo come rimediare.
+
+Soluzione 1 e 2) Cercando su gemini ho trovato la soluzione, gemini mi ha spiegato che andando a sottolineare il nome della classe e premendo ctrl + ., io potevo implementare sia il costruttore della classe che i metodi ereditati.
