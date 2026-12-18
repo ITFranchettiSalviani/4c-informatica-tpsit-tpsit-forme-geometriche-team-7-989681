@@ -186,6 +186,7 @@
             btncalcolaprimafigura.TabIndex = 14;
             btncalcolaprimafigura.Text = "Calcola ";
             btncalcolaprimafigura.UseVisualStyleBackColor = true;
+            btncalcolaprimafigura.Click += btncalcolaprimafigura_Click;
             // 
             // btncalcolasecondafigura
             // 
@@ -197,6 +198,7 @@
             btncalcolasecondafigura.TabIndex = 15;
             btncalcolasecondafigura.Text = "Calcola";
             btncalcolasecondafigura.UseVisualStyleBackColor = true;
+            btncalcolasecondafigura.Click += btncalcolasecondafigura_Click;
             // 
             // lbllatofig
             // 
