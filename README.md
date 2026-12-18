@@ -41,3 +41,33 @@
 
   
 </table>
+
+
+<h1>Progettazione Grafica</h1>
+La finestra principale (Form1) è organizzata in due sezioni simmetriche (sinistra e destra) per permettere il calcolo e il confronto simultaneo di due poligoni diversi.
+Ogni sezione comprende i seguenti controlli grafici:
+
+• Menu a tendina (ComboBox): permette di selezionare il tipo di poligono regolare tra quelli disponibili (Triangolo, Quadrato, Pentagono, Esagono, Ettagono).
+
+	• Prima figura: cmbscegliformageometrica 
+    • Seconda figura: cmbScegliFigura2
+  
+• Casella di testo di input (TextBox): consente all'utente di digitare la misura del lato della figura.
+
+	• Prima figura: txtlunghezzalatoprimo
+	• Seconda figura: txtlunghezzalatosecondo
+  
+• Pulsante di avvio (Button - "CALCOLA"): avvia la logica di calcolo al clic dell'utente.
+
+	• Prima figura: btncalcolaprimafigura
+	• Seconda figura: btncalcolasecondafigura
+  
+• Caselle di testo di output (TextBox): visualizzano i risultati elaborati dal programma.
+
+	• Perimetro: txtrisultatoperimetro1 e txtrisultatoperimetro2
+	• Area: txtareaprimafigura e txtareasecondafigura
+
+
+
+
+
