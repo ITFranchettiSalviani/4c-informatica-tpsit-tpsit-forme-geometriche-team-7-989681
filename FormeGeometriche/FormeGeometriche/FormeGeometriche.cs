@@ -8,10 +8,12 @@ namespace FormeGeometriche
 {
     internal abstract class FormeGeometriche
     {
+        //Attributi (la scelta della sostituzione della visibilità delle variabili (private --> protected) serve affinche possano essere visualizzate dalle sottoclassi
         protected int lato;
         protected int perimetro;
         protected int area;
 
+        //Metodo costruttore
         public FormeGeometriche(int lato)
         {
             this.lato = lato;
@@ -19,10 +21,12 @@ namespace FormeGeometriche
             this.area = 0;
         }
 
+        //Metodi astratti (senza essi una classe non può essere definita astratta)
         public abstract int calcolaPerimetro();
 
         public abstract int calcolaArea();
 
+        //Metodi getter degli attributi
         public int getLato()
         {
             return this.lato;
